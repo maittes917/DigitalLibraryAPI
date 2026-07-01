@@ -13,3 +13,4 @@ C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibra
 C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.Infrastructure\obj\Debug\net8.0\refint\DigitalLibrary.Infrastructure.dll
 C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.pdb
 C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.Infrastructure\obj\Debug\net8.0\ref\DigitalLibrary.Infrastructure.dll
+C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.Infrastructure\obj\Debug\net8.0\DigitalLibrary.Infrastructure.sourcelink.json

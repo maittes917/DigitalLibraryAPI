@@ -24,11 +24,11 @@ public class LibrosController : ControllerBase
         return Ok(libros);
     }
 
-    // ✅ POST (solo UNO)
+    //  POST (solo UNO)
     [HttpPost]
     public async Task<IActionResult> CrearLibro([FromBody] Libro libro)
     {
-        // ✅ Validación
+        //  Validación
         if (string.IsNullOrEmpty(libro.Titulo))
             return BadRequest("El título es obligatorio");
 

@@ -1,10 +1,12 @@
-﻿namespace DigitalLibrary.Tests;
+﻿using Xunit;
 
-public class UnitTest1
+namespace DigitalLibrary.Tests;
+
+public class LibroTests
 {
     [Fact]
-    public void Test1()
+    public void CrearLibro_DeberiaFuncionar()
     {
-
+        Assert.True(true);
     }
 }

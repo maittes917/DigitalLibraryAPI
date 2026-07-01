@@ -170,3 +170,4 @@ C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibra
 C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.API\obj\Debug\net8.0\DigitalLibrary.API.pdb
 C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.API\obj\Debug\net8.0\DigitalLibrary.API.genruntimeconfig.cache
 C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.API\obj\Debug\net8.0\ref\DigitalLibrary.API.dll
+C:\Users\hp\OneDrive - Technology Factory\Escritorio\DigitalLibrary\DigitalLibrary.API\obj\Debug\net8.0\DigitalLibrary.API.sourcelink.json

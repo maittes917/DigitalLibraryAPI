@@ -16,7 +16,7 @@ public class PrestamosController : ControllerBase
         _context = context;
     }
 
-    // ✅ GET
+    // GET
     [HttpGet]
     public async Task<IActionResult> Get()
     {
@@ -27,7 +27,7 @@ public class PrestamosController : ControllerBase
         return Ok(prestamos);
     }
 
-    // ✅ POST (crear préstamo)
+    //  POST (crear préstamo)
     [HttpPost]
     public async Task<IActionResult> Post(Prestamo prestamo)
     {
@@ -37,7 +37,7 @@ public class PrestamosController : ControllerBase
         return Ok(prestamo);
     }
 
-    // ✅ PUT devolver
+    // PUT devolver
     [HttpPut("devolver/{id}")]
     public async Task<IActionResult> DevolverLibro(int id)
     {
